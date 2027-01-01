@@ -1,0 +1,103 @@
+# These settings are synced to GitHub by https://probot.github.io/apps/settings/
+
+repository:
+  description: "Source code spell checker"
+  topics: "rust cli code-quality spell-checker"
+  has_issues: true
+  has_projects: false
+  has_wiki: true
+  has_downloads: true
+  default_branch: main
+
+  # Preference: people do clean commits
+  allow_merge_commit: true
+  # Backup in case we need to clean up commits
+  allow_squash_merge: true
+  # Not really needed
+  allow_rebase_merge: false
+
+  allow_auto_merge: true
+  delete_branch_on_merge: true
+
+  squash_merge_commit_title: "PR_TITLE"
+  squash_merge_commit_message: "PR_BODY"
+  merge_commit_message: "PR_BODY"
+
+labels:
+  - name: A-config
+    color: '#f7e101'
+  - name: A-dict
+    color: '#f7e101'
+  - name: A-exclude
+    color: '#f7e101'
+  - name: A-file-type
+    color: '#f7e101'
+  - name: A-token
+    color: '#f7e101'
+  - name: A-cli
+    color: '#f7e101'
+  - name: A-docs
+    color: '#f7e101'
+  - name: A-gh-action
+    color: '#f7e101'
+  - name: A-precommit
+    color: '#f7e101'
+  - name: A-new-distribution
+    color: '#f7e101'
+
+  - name: "C-bug"
+    description: "Category: Things not working as expected"
+    color: '#f5f1fd'
+  - name: "C-enhancement"
+    description: "Category: Raise on the bar on expectations"
+    color: '#f5f1fd'
+  - name: "C-tracking-issue"
+    description: "Category: A tracking issue for an unstable feature"
+    color: '#f5f1fd'
+  - name: "C-dependencies"
+    description: "Category: Updating dependencies"
+    color: '#f5f1fd'
+
+  - name: "S-triage"
+    description: "Status: New; needs maintainer attention."
+    color: '#D3DDDD'
+  - name: "S-blocked"
+    description: "Status: Blocked on something else such as an RFC or other implementation work."
+    color: '#D3DDDD'
+  - name: "S-experimental"
+    description: "Status: Ongoing experiment that does not require reviewing and won't be merged in its current state."
+    color: '#D3DDDD'
+  - name: "S-waiting-on-design"
+    description: "Status: Waiting on user-facing design to be resolved before implementing"
+    color: '#D3DDDD'
+  - name: "S-waiting-on-decision"
+    description: "Status: Waiting on a go/no-go before implementing"
+    color: '#D3DDDD'
+  - name: "S-waiting-on-mentor"
+    description: "Status: Needs elaboration on the details before doing a 'Call for participation'"
+    color: '#D3DDDD'
+  - name: "S-waiting-on-author"
+    description: "Status: This is awaiting some action (such as code changes or more information) from the author."
+    color: '#D3DDDD'
+  - name: "M-breaking-change"
+    description: "Meta: Implementing or merging this will introduce a breaking change."
+    color: '#E10C02'
+
+  - name: help-wanted
+    color: '#02E10C'
+
+# This serves more as documentation.
+# Branch protection API was replaced by rulesets but settings isn't updated.
+# See https://github.com/repository-settings/app/issues/825
+#
+# branches:
+#   - name: main
+#     protection:
+#       required_pull_request_reviews: null
+#       required_conversation_resolution: true
+#       required_status_checks:
+#         # Required. Require branches to be up to date before merging.
+#         strict: false
+#         contexts: ["CI", "Spell Check with Typos"]
+#       enforce_admins: false
+#       restrictions: null
